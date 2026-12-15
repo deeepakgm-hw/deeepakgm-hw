@@ -5,7 +5,7 @@
 -->
 
 <p align="center">
-  <img src="assets/hero.svg" width="100%" alt="Hi, I'm Deepak GM. Full-Stack Developer, AI/ML and RAG builder. Builder at Halfwave Platforms. Practical software and AI products for real-world problems." />
+  <img src="assets/hero.svg" width="100%" alt="Hi, I'm Deepak GM. Full-Stack Developer, AI/ML. Builder at Halfwave Platforms. Practical software and AI products for real-world problems." />
 </p>
 
 <p align="center">
